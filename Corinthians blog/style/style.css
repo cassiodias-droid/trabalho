@@ -1,0 +1,39 @@
+*{
+    margin: 0px;
+}
+
+h1, h2{
+    font-size: 2em;
+text-align: center;
+  color: green  
+  
+}
+
+body{
+    background-color: rgb(22, 218, 48);
+}
+
+main{
+    width: 70%;
+    margin: auto;
+    background-color: yellow;
+    padding: 50px;
+    border-radius: 15px;
+}
+
+h3, h4 {
+font-size: 2em;
+    color: darkolivegreen;
+text-align: center;
+}
+
+div{
+    padding: 50px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+a{
+    
+}
